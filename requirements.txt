@@ -1,0 +1,17 @@
+from django.shortcuts import render
+from django.template import RequestContext
+from django.contrib import messages
+from django.http import HttpResponse
+from django.conf import settings
+import os
+import pymysql
+from django.core.files.storage import FileSystemStorage
+import cv2
+import os
+import sys
+import numpy
+import matplotlib.pyplot as plt
+from Crypto.Cipher import Blowfish
+from Crypto.Util.Padding import pad, unpad
+from struct import pack
+pip install pycryptodome
